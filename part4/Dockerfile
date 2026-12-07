@@ -6,6 +6,7 @@ COPY CMakeLists.txt ./
 COPY part2 ./part2
 COPY part3 ./part3
 COPY part4 ./part4
+COPY part5 ./part5
 RUN cmake -S . -B /build -DCMAKE_BUILD_TYPE=Debug \
     && cmake --build /build --target parking_tcp -j 2
 

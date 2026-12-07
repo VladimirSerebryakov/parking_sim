@@ -9,4 +9,5 @@ part3/tests/logs/
 parking_named_result.txt
 parking_tcp_result.txt
 part4/logs/
+part5/logs/
 __pycache__/
